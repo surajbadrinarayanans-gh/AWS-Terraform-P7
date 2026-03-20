@@ -1,19 +1,18 @@
-# 3 Tier Archicture using Terraform:
+# 2 Tier Archicture using Terraform:
 
 ---
 
 #### Project Introduction:
 
-In this project I designed and implemented a production-grade 3-tier AWS architecture using Terraform with a focus on immutable infrastructure and automation.
+In this project I designed and implemented a production-grade 2-tier AWS architecture using Terraform with a focus on immutable infrastructure and automation.
 
-I leveraged Launch Templates and Auto Scaling Groups to provision private application instances from a custom AMI, ensuring scalability and self-healing capabilities. 
+I leveraged Launch Templates and Auto Scaling Groups to provision private application instances from a custom AMI, ensuring scalability and self-healing capabilities.
 
 Additionally, I used Terraform’s template to inject user data scripts that automatically configure instances at launch, eliminating manual setup and ensuring consistency.
 
 #### Project Architecture and Folder Structure:
 
 ![1773989916199](image/README/1773989916199.png)
-
 
 ![1773984605681](image/README/1773984605681.png)
 
@@ -25,7 +24,7 @@ Additionally, I used Terraform’s template to inject user data scripts that aut
 
 ![1773974268420](image/README/1773974268420.png)
 
-Creating a Bucket and enabling versioning. 
+Creating a Bucket and enabling versioning.
 
 Versioning is enabled for an extra functionality to the statefile so that we can rollback to previous versions if needed.
 
